@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Jason Su 👋
 
-<!--
-**susunbourne/susunbourne** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Data Science @ UNC Chapel Hill
 
-Here are some ideas to get you started:
+🤖 Machine Learning | AI Engineering | Data Engineering
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Certifications
+
+[AWS Certified Machine Learning Engineer – Associate](https://www.credly.com/badges/fb3641b8-6c9c-4c68-b304-b8b4d7c20a01/public_url)
+
+## Connect with me
+
+[LinkedIn](https://www.linkedin.com/in/jiangyisu/)
